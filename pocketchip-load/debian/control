@@ -9,7 +9,6 @@ Github: github.com/NextThingCo
 
 Package: pocketchip-load
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
-Description: Systemd service to load PocketCHIP configs
- This service checks to see if the booting CHIP is inside a pocketchip, and 
- in response, loads or doesn't load several configuration files.
+Depends: x11-xkb-utils, ${misc:Depends}
+Description: Apply the PocketCHIP X keyboard layout
+ This service sets the pocketchip keyboard map on display :0.

@@ -1,3 +1,9 @@
+pocketchip-load (0.6) trixie; urgency=medium
+
+  * Apply the PocketCHIP X keyboard map once and remove backlight polling.
+
+ -- PocketCHIP packages <noreply@github.com>  Wed, 30 Dec 2026 06:02:58 +0000
+
 pocketchip-load (0.5) stable; urgency=low
 
   * Remove touch panel disabling on sleep, as it will freeze applications using mali when sleep is initiated.
